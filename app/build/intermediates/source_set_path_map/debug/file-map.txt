@@ -1,0 +1,64 @@
+com.smartnotes.app-resValues-0 A:\Maincraft stuffs\SmartNotes\app\build\generated\res\resValues\debug
+com.smartnotes.app-packageDebugResources-1 A:\Maincraft stuffs\SmartNotes\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.smartnotes.app-packageDebugResources-2 A:\Maincraft stuffs\SmartNotes\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.smartnotes.app-merged_res-3 A:\Maincraft stuffs\SmartNotes\app\build\intermediates\merged_res\debug
+com.smartnotes.app-debug-4 A:\Maincraft stuffs\SmartNotes\app\src\debug\res
+com.smartnotes.app-main-5 A:\Maincraft stuffs\SmartNotes\app\src\main\res
+com.smartnotes.app-navigation-runtime-2.7.7-6 C:\Users\shrey\.gradle\caches\9.0.0\transforms\00889cc8b1cfa520364981e8cd45cf1f\transformed\navigation-runtime-2.7.7\res
+com.smartnotes.app-profileinstaller-1.3.0-7 C:\Users\shrey\.gradle\caches\9.0.0\transforms\09fd19bc386de75b5f58e4b8a6208fab\transformed\profileinstaller-1.3.0\res
+com.smartnotes.app-lifecycle-runtime-2.7.0-8 C:\Users\shrey\.gradle\caches\9.0.0\transforms\0b38c02117d316d111d0b50158e16131\transformed\lifecycle-runtime-2.7.0\res
+com.smartnotes.app-ui-release-9 C:\Users\shrey\.gradle\caches\9.0.0\transforms\0e3ab6cb1024baa7d7f5b6e396b6ae83\transformed\ui-release\res
+com.smartnotes.app-material-icons-core-release-10 C:\Users\shrey\.gradle\caches\9.0.0\transforms\0f7b94e1b7f1cfce501412e4278f89f5\transformed\material-icons-core-release\res
+com.smartnotes.app-lifecycle-runtime-ktx-2.7.0-11 C:\Users\shrey\.gradle\caches\9.0.0\transforms\101fe0b170cc7346f67cb820cc97049b\transformed\lifecycle-runtime-ktx-2.7.0\res
+com.smartnotes.app-ui-tooling-data-release-12 C:\Users\shrey\.gradle\caches\9.0.0\transforms\16d2950ec6d691d5eee9e5d8fa167459\transformed\ui-tooling-data-release\res
+com.smartnotes.app-animation-release-13 C:\Users\shrey\.gradle\caches\9.0.0\transforms\1ccde4b6bcf5fbddb62de2bf90dc7e44\transformed\animation-release\res
+com.smartnotes.app-activity-ktx-1.8.2-14 C:\Users\shrey\.gradle\caches\9.0.0\transforms\21ca1fd955aa7672870db36983808e18\transformed\activity-ktx-1.8.2\res
+com.smartnotes.app-runtime-saveable-release-15 C:\Users\shrey\.gradle\caches\9.0.0\transforms\27fc4ddf6fd88b6af952ca76f2da331a\transformed\runtime-saveable-release\res
+com.smartnotes.app-ui-tooling-release-16 C:\Users\shrey\.gradle\caches\9.0.0\transforms\36d55892049d40cb73251fb5d709b4c2\transformed\ui-tooling-release\res
+com.smartnotes.app-lifecycle-livedata-2.7.0-17 C:\Users\shrey\.gradle\caches\9.0.0\transforms\3d3b97622d52310f53d8fe17e77bf2ad\transformed\lifecycle-livedata-2.7.0\res
+com.smartnotes.app-lifecycle-process-2.7.0-18 C:\Users\shrey\.gradle\caches\9.0.0\transforms\432e1b997f4b1f9dc31d51817ffe6f79\transformed\lifecycle-process-2.7.0\res
+com.smartnotes.app-lifecycle-viewmodel-compose-2.7.0-19 C:\Users\shrey\.gradle\caches\9.0.0\transforms\4ca92ade9dde385a157f9e432a23b253\transformed\lifecycle-viewmodel-compose-2.7.0\res
+com.smartnotes.app-ui-geometry-release-20 C:\Users\shrey\.gradle\caches\9.0.0\transforms\4d339a30f3779ca70518fe9ca4fb734f\transformed\ui-geometry-release\res
+com.smartnotes.app-lifecycle-viewmodel-2.7.0-21 C:\Users\shrey\.gradle\caches\9.0.0\transforms\4ff02b186883368be88cc87df16be986\transformed\lifecycle-viewmodel-2.7.0\res
+com.smartnotes.app-emoji2-1.3.0-22 C:\Users\shrey\.gradle\caches\9.0.0\transforms\5e9bf72aebab49d29d1a89c8ae243ee1\transformed\emoji2-1.3.0\res
+com.smartnotes.app-room-runtime-2.6.1-23 C:\Users\shrey\.gradle\caches\9.0.0\transforms\61e0e5712dd13b535cdb326a9a133d3e\transformed\room-runtime-2.6.1\res
+com.smartnotes.app-lifecycle-livedata-core-2.7.0-24 C:\Users\shrey\.gradle\caches\9.0.0\transforms\6a7c078994993492f5717b5f4410f53d\transformed\lifecycle-livedata-core-2.7.0\res
+com.smartnotes.app-hilt-navigation-1.1.0-25 C:\Users\shrey\.gradle\caches\9.0.0\transforms\6af2bf6b7fca9c35252544e741f44957\transformed\hilt-navigation-1.1.0\res
+com.smartnotes.app-ui-tooling-preview-release-26 C:\Users\shrey\.gradle\caches\9.0.0\transforms\6c929d21cae83abc50071865ba6efa72\transformed\ui-tooling-preview-release\res
+com.smartnotes.app-startup-runtime-1.1.1-27 C:\Users\shrey\.gradle\caches\9.0.0\transforms\72e8fe18729c9d8164a856ea76c7f8b3\transformed\startup-runtime-1.1.1\res
+com.smartnotes.app-savedstate-ktx-1.2.1-28 C:\Users\shrey\.gradle\caches\9.0.0\transforms\7482b452e7b3c7e65107ce6dd2aed06c\transformed\savedstate-ktx-1.2.1\res
+com.smartnotes.app-core-ktx-1.12.0-29 C:\Users\shrey\.gradle\caches\9.0.0\transforms\78ee448698f9d5f6ff739af666698d86\transformed\core-ktx-1.12.0\res
+com.smartnotes.app-ui-unit-release-30 C:\Users\shrey\.gradle\caches\9.0.0\transforms\78f085dfac9693e1b8048aabf24f874b\transformed\ui-unit-release\res
+com.smartnotes.app-foundation-release-31 C:\Users\shrey\.gradle\caches\9.0.0\transforms\7b65f4befdaba15aecf8802ebb3326f8\transformed\foundation-release\res
+com.smartnotes.app-sqlite-framework-2.4.0-32 C:\Users\shrey\.gradle\caches\9.0.0\transforms\8450b38752397935402f696638468e82\transformed\sqlite-framework-2.4.0\res
+com.smartnotes.app-material-ripple-release-33 C:\Users\shrey\.gradle\caches\9.0.0\transforms\86fd714265cf472ce39cc7fd39cd6e4a\transformed\material-ripple-release\res
+com.smartnotes.app-activity-compose-1.8.2-34 C:\Users\shrey\.gradle\caches\9.0.0\transforms\8bfc33aa4585677a2a092655ab3341a6\transformed\activity-compose-1.8.2\res
+com.smartnotes.app-annotation-experimental-1.4.0-35 C:\Users\shrey\.gradle\caches\9.0.0\transforms\8d5a037babeaf983265c1baa3bf89e3b\transformed\annotation-experimental-1.4.0\res
+com.smartnotes.app-fragment-1.5.1-36 C:\Users\shrey\.gradle\caches\9.0.0\transforms\9026c00c73a29667e03aae6fed3b76af\transformed\fragment-1.5.1\res
+com.smartnotes.app-ui-util-release-37 C:\Users\shrey\.gradle\caches\9.0.0\transforms\923a7fdf8a3b706a8ae811a0051ee085\transformed\ui-util-release\res
+com.smartnotes.app-ui-graphics-release-38 C:\Users\shrey\.gradle\caches\9.0.0\transforms\924646b332af3c238c416a5631b6d999\transformed\ui-graphics-release\res
+com.smartnotes.app-ui-test-manifest-1.6.1-39 C:\Users\shrey\.gradle\caches\9.0.0\transforms\a0e47b7a184e775b6300bce90818c337\transformed\ui-test-manifest-1.6.1\res
+com.smartnotes.app-datastore-1.0.0-40 C:\Users\shrey\.gradle\caches\9.0.0\transforms\a0eec20fd3f4623332931348531074ba\transformed\datastore-1.0.0\res
+com.smartnotes.app-navigation-compose-2.7.7-41 C:\Users\shrey\.gradle\caches\9.0.0\transforms\a22d71432b8193cbeb8ca0d29f5afac8\transformed\navigation-compose-2.7.7\res
+com.smartnotes.app-core-1.12.0-42 C:\Users\shrey\.gradle\caches\9.0.0\transforms\a2342b6d19c59c86428a6ae6ad4a10b5\transformed\core-1.12.0\res
+com.smartnotes.app-foundation-layout-release-43 C:\Users\shrey\.gradle\caches\9.0.0\transforms\aa77e44e50f6ef532c191e15c774e322\transformed\foundation-layout-release\res
+com.smartnotes.app-runtime-release-44 C:\Users\shrey\.gradle\caches\9.0.0\transforms\aab9dff580afda5ab4d4f13b9cd83aec\transformed\runtime-release\res
+com.smartnotes.app-datastore-preferences-1.0.0-45 C:\Users\shrey\.gradle\caches\9.0.0\transforms\ac5a76f76676edd2fab77592967747e2\transformed\datastore-preferences-1.0.0\res
+com.smartnotes.app-animation-core-release-46 C:\Users\shrey\.gradle\caches\9.0.0\transforms\ac64d3b8c4a06f55d4407feda71abab0\transformed\animation-core-release\res
+com.smartnotes.app-core-runtime-2.2.0-47 C:\Users\shrey\.gradle\caches\9.0.0\transforms\aed8c94bcb2b5f47a73b1dbd5cf46f85\transformed\core-runtime-2.2.0\res
+com.smartnotes.app-hilt-navigation-compose-1.1.0-48 C:\Users\shrey\.gradle\caches\9.0.0\transforms\b42c2fb23e099bf629a6a77914d948ea\transformed\hilt-navigation-compose-1.1.0\res
+com.smartnotes.app-room-ktx-2.6.1-49 C:\Users\shrey\.gradle\caches\9.0.0\transforms\ba846a7127a066919a7d77d052da158f\transformed\room-ktx-2.6.1\res
+com.smartnotes.app-sqlite-2.4.0-50 C:\Users\shrey\.gradle\caches\9.0.0\transforms\c67499874d77a579676ac15c05f5d130\transformed\sqlite-2.4.0\res
+com.smartnotes.app-navigation-common-2.7.7-51 C:\Users\shrey\.gradle\caches\9.0.0\transforms\cabc9985470cc885206506de756ca2b4\transformed\navigation-common-2.7.7\res
+com.smartnotes.app-savedstate-1.2.1-52 C:\Users\shrey\.gradle\caches\9.0.0\transforms\d1c39857d551b8aa78c7b3476afc045c\transformed\savedstate-1.2.1\res
+com.smartnotes.app-material3-release-53 C:\Users\shrey\.gradle\caches\9.0.0\transforms\d2cbffbffe9ba35c787eadfdb48b9b04\transformed\material3-release\res
+com.smartnotes.app-navigation-common-ktx-2.7.7-54 C:\Users\shrey\.gradle\caches\9.0.0\transforms\d673898bbd0e60dde351e5225a9428a6\transformed\navigation-common-ktx-2.7.7\res
+com.smartnotes.app-activity-1.8.2-55 C:\Users\shrey\.gradle\caches\9.0.0\transforms\d838a6d2b73151b74227d261309013de\transformed\activity-1.8.2\res
+com.smartnotes.app-ui-text-release-56 C:\Users\shrey\.gradle\caches\9.0.0\transforms\dcdad55e334337d1667f13dd3b687b96\transformed\ui-text-release\res
+com.smartnotes.app-lifecycle-viewmodel-savedstate-2.7.0-57 C:\Users\shrey\.gradle\caches\9.0.0\transforms\e1e66b50518352b75ac960b63585db6f\transformed\lifecycle-viewmodel-savedstate-2.7.0\res
+com.smartnotes.app-lifecycle-livedata-core-ktx-2.7.0-58 C:\Users\shrey\.gradle\caches\9.0.0\transforms\e2fd89a5e6269a711704192c19c7ed67\transformed\lifecycle-livedata-core-ktx-2.7.0\res
+com.smartnotes.app-material-release-59 C:\Users\shrey\.gradle\caches\9.0.0\transforms\e9f4f4b1738dfc3f3794bea7da60b9a2\transformed\material-release\res
+com.smartnotes.app-material-icons-extended-release-60 C:\Users\shrey\.gradle\caches\9.0.0\transforms\ecf613ef0e3a2d9a34be71d1edb4ab66\transformed\material-icons-extended-release\res
+com.smartnotes.app-lifecycle-viewmodel-ktx-2.7.0-61 C:\Users\shrey\.gradle\caches\9.0.0\transforms\ee7728f13dd227ac5903ff0c62448a6d\transformed\lifecycle-viewmodel-ktx-2.7.0\res
+com.smartnotes.app-navigation-runtime-ktx-2.7.7-62 C:\Users\shrey\.gradle\caches\9.0.0\transforms\f0eb8dbf32c57554d30950639e1d9ae9\transformed\navigation-runtime-ktx-2.7.7\res
+com.smartnotes.app-customview-poolingcontainer-1.0.0-63 C:\Users\shrey\.gradle\caches\9.0.0\transforms\f7266cf750ad91759e31776a75300077\transformed\customview-poolingcontainer-1.0.0\res
